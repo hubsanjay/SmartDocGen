@@ -1,0 +1,10 @@
+langchain
+langchain-groq
+langchain-core
+langgraph
+python-dotenv
+python-docx
+pydantic
+fastapi
+uvicorn
+python-multipart

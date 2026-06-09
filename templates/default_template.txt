@@ -1,0 +1,8 @@
+SOP Template
+
+1. Purpose
+2. Scope
+3. Responsibilities
+4. Procedure
+5. References
+6. Revision History
